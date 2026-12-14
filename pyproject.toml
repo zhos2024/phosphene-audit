@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phosphene-audit"
+version = "1.0.0"
+description = "Offline checks for phosphene encoder parameters and nominal integer event schedules"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=2"]
+
+[project.optional-dependencies]
+p2p = ["pulse2percept==0.11.0"]
+evidence = ["pillow==13.0.0", "numpy==2.5.5", "scipy==1.18.1", "pulse2percept==0.11.0"]
+dev = ["pytest", "pytest-cov", "ruff", "mypy"]
+
+[project.scripts]
+phosphene-audit = "phosphene_audit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["phosphene_audit", "phosphene_audit.adapters"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+phosphene_audit = ["fixtures/lee-tie.json", "fixtures/shared-return.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.11"
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.coverage.run]
+branch = true
+source = ["phosphene_audit"]
+relative_files = true

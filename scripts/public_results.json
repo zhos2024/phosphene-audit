@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "Config_Benchmarks.json": "8343d71280e4fab62364bd28687e5b3c62cf8eb2c743fccf7f31732e8cd9efed",
+    "DAVIS-2017-trainval-480p.zip": "e3d0b5b77c3d031b000a19e0e25e3e2cac65d183755601bc2cf066df1a2aa492",
+    "FINAL_REPRO_RunPackageC_EMNIST_COCO_seed0042_20260614.ipynb": "1afdaa16c8625dfa1d054f15ff16e525a265f4a1abb714a3d604c4fdb6caa98d"
+  },
+  "seed": 20261213,
+  "dev": {
+    "records": 128, "legal": 67, "corrected": 20, "trimmed": 18,
+    "both_failed": 21, "missed": 2, "residual": 23, "adjacent": 25,
+    "jsonl_sha256": "501ef426803425b318084dc06d850b2773aad539820c4cc411e4aa2dbadf6f25"
+  },
+  "smoke": {
+    "records": 512, "legal": 284, "corrected": 99, "trimmed": 20,
+    "both_failed": 94, "missed": 15, "residual": 109, "adjacent": 108,
+    "jsonl_sha256": "47c73df3370c4b667ce258a730dfce35ccaebdfa180f3b20b635e2a1e835c73d"
+  }
+}

@@ -1,0 +1,6 @@
+include *.md LICENSE .gitattributes
+recursive-include tests *.py
+recursive-include scripts *.py
+include scripts/public_results.json
+global-exclude *.py[cod] *.npy *.npz *.jpg *.png *.zip *.pt *.pth *.mat *.nwb *.log
+prune data

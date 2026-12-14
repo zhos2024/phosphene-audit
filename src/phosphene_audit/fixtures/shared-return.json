@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "kind": "events",
+  "tick_ms": "1/4",
+  "code_uA": 1,
+  "frame_ticks": 40,
+  "deadline_frames": 2,
+  "groups": {
+    "0": "R",
+    "1": "R",
+    "2": "T"
+  },
+  "window": 4,
+  "max_tick": 4096,
+  "code_limit": 127,
+  "max_active": 2,
+  "max_total": 220,
+  "max_return": 150,
+  "max_abs_window": 800,
+  "max_square_window": 80000,
+  "interval": "[start,end)"
+}
