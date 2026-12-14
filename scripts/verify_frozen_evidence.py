@@ -16,19 +16,19 @@ from fractions import Fraction
 from pathlib import Path
 from types import SimpleNamespace
 
+import numpy as np
+from PIL import Image, ImageOps
+
 # The verifier always exercises this checkout, even from a separate host environment.
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-import numpy as np
-from PIL import Image, ImageOps
-
-from phosphene_audit.adapters import lee
-from phosphene_audit.adapters.pulse2percept import shared_return
-from phosphene_audit.ledger import scan
-from phosphene_audit.oracle import reference
-from phosphene_audit.projection import project
-from phosphene_audit.schema import require
+from phosphene_audit.adapters import lee  # noqa: E402
+from phosphene_audit.adapters.pulse2percept import shared_return  # noqa: E402
+from phosphene_audit.ledger import scan  # noqa: E402
+from phosphene_audit.oracle import reference  # noqa: E402
+from phosphene_audit.projection import project  # noqa: E402
+from phosphene_audit.schema import require  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2] / "phosphene_audit_smoke"
 REPORT = "0549a8cab202e28f1d4aca6367d45192dd68a28a8c56c67a52490e2ac1de4cf4"
